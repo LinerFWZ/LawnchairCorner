@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lawnchair 小部件圆角统一</string>
+    <string name="xposed_description">将 Lawnchair 桌面所有小部件圆角强制统一为 8dp（含米家等硬编码大圆角第三方背景修补）。</string>
+</resources>

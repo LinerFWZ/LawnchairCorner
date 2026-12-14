@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lawnchair Widget Corner (8dp)</string>
+    <string name="xposed_description">Force unify all desktop widget rounded corners to 8dp in Lawnchair (including hardcoded third-party widget backgrounds).</string>
+</resources>

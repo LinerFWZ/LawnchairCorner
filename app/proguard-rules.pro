@@ -1,0 +1,2 @@
+-keep class io.github.linerfwz.lawnchaircorner.** { *; }
+-keep class * implements de.robv.android.xposed.IXposedHookLoadPackage { *; }
