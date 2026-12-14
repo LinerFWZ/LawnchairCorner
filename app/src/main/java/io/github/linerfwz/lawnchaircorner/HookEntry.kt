@@ -547,7 +547,7 @@ class HookEntry : IXposedHookLoadPackage {
         override fun getOutline(view: View, outline: Outline) {
             val rect = Rect()
             if (delegate != null && (!isHostView || delegate !== ViewOutlineProvider.BACKGROUND)) {
-                runCatching { delegate.getOutline(view, outline) }
+                runCatching { delegate?.getOutline(view, outline) }
                 if (outline.getRect(rect) && !rect.isEmpty) {
                     outline.setRoundRect(rect, radiusPx)
                     return
